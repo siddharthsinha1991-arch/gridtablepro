@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brambleford Supply Co. (demo), page 4 of 5</title>
+  <style>
+    body { font-family: system-ui, "Segoe UI", sans-serif; color: #1e293b; max-width: 960px; margin: 0 auto; padding: 24px 16px 60px; }
+    .demo-note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 10px 14px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; padding: 0; list-style: none; }
+    .product-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; text-align: center; }
+    .product-name { font-size: 15px; margin: 8px 0 2px; }
+    .SKU { margin: 0; color: #64748b; font-size: 13px; }
+    .price { margin: 6px 0 0; font-weight: 700; }
+    .pagination { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 24px; }
+    .disabled { color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <p class="demo-note">Demo page for <a href="../">GridTablePro</a>. Brambleford Supply Co. and all its products are invented. Nothing is for sale.</p>
+  <h1>Brambleford Supply Co.: trade catalogue</h1>
+  <p>Products 73 to 96 of 120</p>
+  <ul class="products">
+    <li class="product-card" data-id="BF-1073">
+      <img src="img/wood-screw.svg" width="96" height="96" alt="Stainless Wood Screw">
+      <h3 class="product-name">Stainless Wood Screw</h3>
+      <p class="SKU">BF-1073</p>
+      <p class="price">$3.80</p>
+    </li>
+    <li class="product-card" data-id="BF-1074">
+      <img src="img/claw-hammer.svg" width="96" height="96" alt="Stainless Claw Hammer">
+      <h3 class="product-name">Stainless Claw Hammer</h3>
+      <p class="SKU">BF-1074</p>
+      <p class="price">$16.45</p>
+    </li>
+    <li class="product-card" data-id="BF-1075">
+      <img src="img/paint-brush.svg" width="96" height="96" alt="Stainless Paint Brush">
+      <h3 class="product-name">Stainless Paint Brush</h3>
+      <p class="SKU">BF-1075</p>
+      <p class="price">$5.10</p>
+    </li>
+    <li class="product-card" data-id="BF-1076">
+      <img src="img/cable-reel.svg" width="96" height="96" alt="Stainless Cable Reel">
+      <h3 class="product-name">Stainless Cable Reel</h3>
+      <p class="SKU">BF-1076</p>
+      <p class="price">$18.75</p>
+    </li>
+    <li class="product-card" data-id="BF-1077">
+      <img src="img/storage-crate.svg" width="96" height="96" alt="Stainless Storage Crate">
+      <h3 class="product-name">Stainless Storage Crate</h3>
+      <p class="SKU">BF-1077</p>
+      <p class="price">$7.40</p>
+    </li>
+    <li class="product-card" data-id="BF-1078">
+      <img src="img/work-glove.svg" width="96" height="96" alt="Stainless Work Glove">
+      <h3 class="product-name">Stainless Work Glove</h3>
+      <p class="SKU">BF-1078</p>
+      <p class="price">$20.05</p>
+    </li>
+    <li class="product-card" data-id="BF-1079">
+      <img src="img/led-lamp.svg" width="96" height="96" alt="Stainless LED Lamp">
+      <h3 class="product-name">Stainless LED Lamp</h3>
+      <p class="SKU">BF-1079</p>
+      <p class="price">$9.70</p>
+    </li>
+    <li class="product-card" data-id="BF-1080">
+      <img src="img/tape-measure.svg" width="96" height="96" alt="Stainless Tape Measure">
+      <h3 class="product-name">Stainless Tape Measure</h3>
+      <p class="SKU">BF-1080</p>
+      <p class="price">$22.35</p>
+    </li>
+    <li class="product-card" data-id="BF-1081">
+      <img src="img/hex-bolt.svg" width="96" height="96" alt="Workshop Hex Bolt">
+      <h3 class="product-name">Workshop Hex Bolt</h3>
+      <p class="SKU">BF-1081</p>
+      <p class="price">$11.00</p>
+    </li>
+    <li class="product-card" data-id="BF-1082">
+      <img src="img/flat-washer.svg" width="96" height="96" alt="Workshop Flat Washer">
+      <h3 class="product-name">Workshop Flat Washer</h3>
+      <p class="SKU">BF-1082</p>
+      <p class="price">$24.65</p>
+    </li>
+    <li class="product-card" data-id="BF-1083">
+      <img src="img/wood-screw.svg" width="96" height="96" alt="Workshop Wood Screw">
+      <h3 class="product-name">Workshop Wood Screw</h3>
+      <p class="SKU">BF-1083</p>
+      <p class="price">$13.30</p>
+    </li>
+    <li class="product-card" data-id="BF-1084">
+      <img src="img/claw-hammer.svg" width="96" height="96" alt="Workshop Claw Hammer">
+      <h3 class="product-name">Workshop Claw Hammer</h3>
+      <p class="SKU">BF-1084</p>
+      <p class="price">$26.95</p>
+    </li>
+    <li class="product-card" data-id="BF-1085">
+      <img src="img/paint-brush.svg" width="96" height="96" alt="Workshop Paint Brush">
+      <h3 class="product-name">Workshop Paint Brush</h3>
+      <p class="SKU">BF-1085</p>
+      <p class="price">$15.60</p>
+    </li>
+    <li class="product-card" data-id="BF-1086">
+      <img src="img/cable-reel.svg" width="96" height="96" alt="Workshop Cable Reel">
+      <h3 class="product-name">Workshop Cable Reel</h3>
+      <p class="SKU">BF-1086</p>
+      <p class="price">$4.25</p>
+    </li>
+    <li class="product-card" data-id="BF-1087">
+      <img src="img/storage-crate.svg" width="96" height="96" alt="Workshop Storage Crate">
+      <h3 class="product-name">Workshop Storage Crate</h3>
+      <p class="SKU">BF-1087</p>
+      <p class="price">$17.90</p>
+    </li>
+    <li class="product-card" data-id="BF-1088">
+      <img src="img/work-glove.svg" width="96" height="96" alt="Workshop Work Glove">
+      <h3 class="product-name">Workshop Work Glove</h3>
+      <p class="SKU">BF-1088</p>
+      <p class="price">$6.55</p>
+    </li>
+    <li class="product-card" data-id="BF-1089">
+      <img src="img/led-lamp.svg" width="96" height="96" alt="Workshop LED Lamp">
+      <h3 class="product-name">Workshop LED Lamp</h3>
+      <p class="SKU">BF-1089</p>
+      <p class="price">$19.20</p>
+    </li>
+    <li class="product-card" data-id="BF-1090">
+      <img src="img/tape-measure.svg" width="96" height="96" alt="Workshop Tape Measure">
+      <h3 class="product-name">Workshop Tape Measure</h3>
+      <p class="SKU">BF-1090</p>
+      <p class="price">$8.85</p>
+    </li>
+    <li class="product-card" data-id="BF-1091">
+      <img src="img/hex-bolt.svg" width="96" height="96" alt="Site Hex Bolt">
+      <h3 class="product-name">Site Hex Bolt</h3>
+      <p class="SKU">BF-1091</p>
+      <p class="price">$21.50</p>
+    </li>
+    <li class="product-card" data-id="BF-1092">
+      <img src="img/flat-washer.svg" width="96" height="96" alt="Site Flat Washer">
+      <h3 class="product-name">Site Flat Washer</h3>
+      <p class="SKU">BF-1092</p>
+      <p class="price">$10.15</p>
+    </li>
+    <li class="product-card" data-id="BF-1093">
+      <img src="img/wood-screw.svg" width="96" height="96" alt="Site Wood Screw">
+      <h3 class="product-name">Site Wood Screw</h3>
+      <p class="SKU">BF-1093</p>
+      <p class="price">$23.80</p>
+    </li>
+    <li class="product-card" data-id="BF-1094">
+      <img src="img/claw-hammer.svg" width="96" height="96" alt="Site Claw Hammer">
+      <h3 class="product-name">Site Claw Hammer</h3>
+      <p class="SKU">BF-1094</p>
+      <p class="price">$12.45</p>
+    </li>
+    <li class="product-card" data-id="BF-1095">
+      <img src="img/paint-brush.svg" width="96" height="96" alt="Site Paint Brush">
+      <h3 class="product-name">Site Paint Brush</h3>
+      <p class="SKU">BF-1095</p>
+      <p class="price">$25.10</p>
+    </li>
+    <li class="product-card" data-id="BF-1096">
+      <img src="img/cable-reel.svg" width="96" height="96" alt="Site Cable Reel">
+      <h3 class="product-name">Site Cable Reel</h3>
+      <p class="SKU">BF-1096</p>
+      <p class="price">$14.75</p>
+    </li>
+  </ul>
+  <nav class="pagination" aria-label="Pagination"><a rel="prev" href="page-3.html">&lsaquo; Previous</a> <span>Page 4 of 5</span> <a rel="next" href="page-5.html">Next &rsaquo;</a></nav>
+</body>
+</html>

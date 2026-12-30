@@ -20,7 +20,8 @@
 <body>
   <div class="hero">
     <h1>GridTablePro (Grid &amp; Table to Excel/CSV)</h1>
-    <p>100% Local Chrome Extension to extract HTML tables, repeating product cards, and multi-page lists straight into clean Excel (.XLSX) and UTF-8 CSV files — with zero login and zero cloud servers.</p>
+    <p>100% Local Chrome Extension to extract HTML tables, repeating product cards, and multi-page lists straight into clean Excel (.XLSX) and UTF-8 CSV files — with zero login. The data you export stays on your computer.</p>
+    <p style="margin-top:12px"><a href="demo/" style="color:#93c5fd">Try it on our demo catalogue</a></p>
   </div>
 
   <h2>Key Features</h2>
@@ -28,7 +29,7 @@
     <li><strong>Smart Sibling-Pattern Picker:</strong> Click any table or repeating product/directory card to detect all matching rows automatically.</li>
     <li><strong>Interactive Column Mapper:</strong> Rename columns, strip currency symbols into clean Excel numbers, and extract link/image URLs live.</li>
     <li><strong>Auto-Pagination &amp; Infinite-Scroll Stitcher (Pro):</strong> Automatically advance across multiple pages or scrolling feeds and export one combined dataset.</li>
-    <li><strong>100% Local Execution:</strong> All extraction runs strictly inside your browser tab. Zero external servers, zero account sign-up.</li>
+    <li><strong>100% Local Execution:</strong> All extraction runs inside your browser tab, with no account sign-up. Only Pro license checks contact a server (see <a href="#privacy">Privacy Policy</a>).</li>
   </ul>
 
   <h2>Pricing Plans</h2>
@@ -45,20 +46,35 @@
     </div>
     <div class="card">
       <strong>Pro Lifetime</strong>
-      <div class="price">$29 one-time</div>
+      <div class="price">$79 one-time</div>
       <p>One-time payment for permanent Pro access on your browser via instant license key activation. No recurring fees.</p>
     </div>
   </div>
 
   <h2 id="privacy">Privacy Policy</h2>
-  <p><strong>Effective Date:</strong> December 28, 2026</p>
-  <p>GridTablePro operates 100% locally inside your Google Chrome browser. We do <strong>not</strong> collect, transmit, store, or sell any browsing history, scraped webpage content, or personal data on external servers. User column preferences and license status are stored locally on your device using Chrome's built-in <code>chrome.storage.local</code> API. When activating a paid Pro License Key, only the license key string is verified against our payment processor (Dodo Payments) to unlock Pro features.</p>
+  <p><strong>Effective Date:</strong> December 30, 2026</p>
+  <p><strong>Scraped webpage data stays 100% local.</strong> The pages you export, the rows, the column names and the files you create are processed and kept in your own browser. GridTablePro never sends them anywhere, and it sends no usage data or analytics. Column preferences, saved recipes, collected rows and your license details are stored on your device with Chrome's <code>chrome.storage.local</code>. Auto-Pagination and Auto-Scroll click and scroll the site you are on, so that site sees those page loads as it would if you did them yourself.</p>
 
-  <h2 id="terms">Terms of Service</h2>
+  <h3>What is sent to Polar during a license check</h3>
+  <p>Payments and license keys are handled by <a href="https://polar.sh">Polar</a>. Only if you use a Pro license key, the extension sends these requests to <code>api.polar.sh</code> over HTTPS:</p>
+  <ul>
+    <li><strong>When you activate:</strong> your license key, the GridTablePro organization ID, and the fixed label "GridTablePro Chrome Extension". If the key turns out not to be a GridTablePro Pro key, the extension at once asks Polar to release that activation.</li>
+    <li><strong>While Pro is active</strong> (when you use the extension, after 24 hours have passed since the last successful check): your license key, the activation ID that Polar issued at activation, and the organization ID.</li>
+    <li><strong>When you deactivate this device:</strong> your license key, the activation ID, and the organization ID.</li>
+  </ul>
+  <p>As with any web request, Polar also receives your IP address and standard browser information, including which extension sent the request. Nothing about the pages you visit or the data you export is included. Polar's reply describes the license; the extension keeps only your key, the activation ID, the plan and the time of the last check.</p>
+
+  <h3>Buying and this website</h3>
+  <p>The Buy buttons open Polar's checkout page, where what you enter is handled by Polar under its own privacy policy. This website is hosted on GitHub Pages, and GitHub may log visitors' IP addresses. The page shown after removing the extension is also on this website.</p>
+
+  <h3>Optional feedback links</h3>
+  <p>The extension has optional feedback links: "Tell me what you're exporting", "What will you use this for?" and "Didn't work on this page?". They open only if you click them, and they never send data automatically: no page address, no exported rows and no usage information is attached. Each opens a page on this website with one question, and an answer reaches us only if you send the email draft yourself. The extension remembers on your device that it has asked "What will you use this for?", so it asks only once.</p>
+
+<h2 id="terms">Terms of Service</h2>
   <p>GridTablePro is provided as a local browser productivity tool by GridTable Labs (Siddharth Sinha). Users are solely responsible for complying with the terms of service and applicable laws of any websites from which they export publicly visible data. Pro license keys are issued for individual commercial or personal use and may not be publicly redistributed.</p>
 
   <h2 id="refunds">Refund &amp; Cancellation Policy</h2>
-  <p>Monthly subscriptions ($9/month) may be canceled at any time prior to the next billing cycle with no further charges. If GridTablePro Pro fails to work as described and we cannot resolve your issue, we offer a full <strong>14-day money-back refund</strong> on both Monthly and Lifetime ($29) purchases—simply email support with your order receipt.</p>
+  <p>Monthly subscriptions ($9/month) may be canceled at any time prior to the next billing cycle with no further charges. If GridTablePro Pro fails to work as described and we cannot resolve your issue, we offer a full <strong>14-day money-back refund</strong> on both Monthly and Lifetime ($79) purchases—simply email support with your order receipt.</p>
 
   <h2 id="contact">Contact &amp; Support</h2>
   <p><strong>Publisher:</strong> GridTable Labs (Siddharth Sinha)<br />
